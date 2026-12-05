@@ -1,0 +1,18 @@
+Gladys TAO Orléans integration
+Copyright 2026 William Deren
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+The timetable (GTFS) and the real-time trip updates (GTFS-RT) come from the
+open data of TAO, the public transport network of Orléans, published
+by Orléans Métropole (network run by Keolis Métropole Orléans) on
+https://transport.data.gouv.fr/datasets/gtfs-netex-et-gtfs-rt-reseau-tao-orleans-metropole
+(files served by chouette.enroute.mobi and ara-api.enroute.mobi)
+under the Licence Ouverte / Open Licence 2.0 (Etalab):
+https://www.etalab.gouv.fr/licence-ouverte-open-licence/. Source: TAO,
+Orléans Métropole. The widgets show the source (TAO) and the time of
+each reading. The files under test/fixtures are extracts of these data, kept
+under the same licence.
+
+This community integration is not affiliated with, endorsed or sponsored by
+TAO or Orléans Métropole.
